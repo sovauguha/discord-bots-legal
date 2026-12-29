@@ -1,6 +1,6 @@
-# 📜 Правовая документация — [Название команды]
+# 📜 Правовая документация — Uguha Dev Team
 
-Официальный репозиторий с правовой документацией, регламентом разработки, условиями использования и политиками конфиденциальности Discord-ботов команды **[Название команды]**.
+Официальный репозиторий с правовой документацией, регламентом разработки, условиями использования и политиками конфиденциальности Discord-ботов команды **Uguha Dev Team**.
 
 ---
 
@@ -14,8 +14,9 @@
 
 | Бот | Условия использования | Политика конфиденциальности |
 | :--- | :--- | :--- |
-| **[Uguha Dev Team Bot]** | [Terms of Service](./public-bots/dev-team-bot/TOS.md) | [Privacy Policy](./public-bots/dev-team-bot/PRIVACY.md) |
-| **[Uguha Mafia Bot]** | [Terms of Service](./public-bots/mafia-bot/TOS.md) | [Privacy Policy](./public-bots/mafia-bot/PRIVACY.md) |
+| **Uguha Dev Team Bot** | [Terms of Service](./public-bots/dev-team-bot/TOS.md) | [Privacy Policy](./public-bots/dev-team-bot/PRIVACY.md) |
+| **Uguha Mafia Bot** | [Terms of Service](./public-bots/mafia-bot/TOS.md) | [Privacy Policy](./public-bots/mafia-bot/PRIVACY.md) |
+
 ---
 
 ### 🔒 Индивидуальные боты серверов (`custom-bots/`)
